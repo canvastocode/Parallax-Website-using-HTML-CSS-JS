@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #fff;
+  background-color: #0a0a0a;
+  overflow-x: hidden;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  z-index: 100;
+  transition: 0.3s;
+}
+
+nav.scrolled {
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #00c2ff;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+ul li a:hover {
+  color: #00c2ff;
+}
+
+.parallax {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.parallax::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 3;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.content p {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.btn {
+  margin-top: 2rem;
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border: 2px solid #00c6ff;
+  color: #00c6ff;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+  position: relative;
+  z-index: 3;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.bg1 {
+  background-image: url("https://images.unsplash.com/photo-1591090704986-bda6c3c93d9c?auto=format&fit=crop&w=1920&q=80");
+}
+.bg2 {
+  background-image: url("150353329_10487893.jpg");
+}
+.bg3 {
+  background-image: url("headphones-displayed-against-dark-background.png");
+}
+
+.product-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  opacity: 0.15;
+  filter: drop-shadow(0 0 80px rgba(0, 114, 255, 0.7));
+  z-index: 2;
+  transition: transform 0.2s ease;
+  will-change: transform;
+}
+
+section {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: #111;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #00c6ff;
+}
+
+section p {
+  color: #ccc;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .content h1 {
+    font-size: 2.2rem;
+  }
+  section h2 {
+    font-size: 1.6rem;
+  }
+  .product-bg {
+    width: 280px;
+    opacity: 0.2;
+  }
+}
